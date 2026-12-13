@@ -10,6 +10,13 @@ Local Qwen4 also planned and coordinated these publication drafts through Herdr/
 
 In one 15m 37s task, Qwen produced 25 assistant responses and attempted 38 tool calls. It delivered a scoped assignment and reviewed the handoff, but needed a role correction, hit two output limits, and continued after a recorded compaction. These are an assisted case study, not a general success rate. See [authorship, exact statistics, and failures](docs/authorship-and-coordination.md).
 
+## Other models on the same GPU
+
+- [Bonsai 2 9B and Bonsai 2.5 27B](docs/bonsai-findings.md): 9B with MTP was the fastest tested Bonsai setup for bounded coding; 27B hybrid was much slower. Qwen4 remained the persistent local choice on the small mixed suite.
+- [Inkling 2 Mini SQ-10](docs/inkling-findings.md): verified hybrid Strata setup at 16K, with 4.13–5.30 tok/s mean short decode depending on placement and routing. It passed a simple Pi fixture but timed out on two harder tasks.
+
+## Qwen4 documentation
+
 - [Hardware and software](docs/hardware-setup.md)
 - [Optimization findings and methodology](docs/optimization-findings.md)
 - [Pi integration and known issues](docs/known-issues.md)
