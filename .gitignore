@@ -1,0 +1,16 @@
+models/
+packs/
+results/
+.cache/
+.pi/
+*.gguf
+*.safetensors
+*.bin
+*.log
+*.jsonl
+.env
+.env.*
+auth.json
+credentials.json
+*.pem
+*.key
